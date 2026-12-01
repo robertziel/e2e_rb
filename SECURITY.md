@@ -2,11 +2,11 @@
 
 ## Supported versions
 
-No release yet: 0.1.0 is the first ([CHANGELOG](CHANGELOG.md)). From then on:
+The current release is 0.1.0.beta ([CHANGELOG](CHANGELOG.md)).
 
 | version | supported |
 | --- | --- |
-| 0.1.x | yes |
+| 0.1.x (its betas included) | yes |
 
 ## Reporting a vulnerability
 

@@ -41,7 +41,7 @@ end
 
 | | |
 | --- | --- |
-| Ruby | `gem "e2e_rb"` in the `Gemfile` (Ruby >= 3.2; RSpec 3.13, Minitest 5 or 6) |
+| Ruby | `gem "e2e_rb", "~> 0.1.0.beta"` in the `Gemfile`, or `gem install e2e_rb --pre` (Ruby >= 3.2; RSpec 3.13, Minitest 5 or 6) |
 | Node | `^22.22.3 \|\| >=24.8.0` (e2e's `engines.node`; the bridge refuses any other) |
 | npm, in the project under test | `npm i -D e2e@~0.23.1 @e2e-dev/web` (the web engine) — e2e_rb `0.1.x` needs e2e `~> 0.23.1` |
 | Browser | the Chromium build of the engine's `playwright-core`: `npx playwright-core install --with-deps chromium` |

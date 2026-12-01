@@ -3,9 +3,12 @@
 All notable changes to e2e_rb. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - unreleased
+## [Unreleased]
 
-First release. Works with e2e `~> 0.23.1` (npm), Ruby >= 3.2, RSpec 3.13, Minitest 5 and 6.
+## [0.1.0.beta] - 2026-12-01
+
+First release, a beta (git tag `v0.1.0.beta`): `gem install e2e_rb --pre`.
+Works with e2e `~> 0.23.1` (npm), Ruby >= 3.2, RSpec 3.13, Minitest 5 and 6.
 
 ### Added
 - RSpec adapter (`require "e2e_rb/rspec"`, `type: :e2e`) with e2e's 16 locator/screen matchers.
