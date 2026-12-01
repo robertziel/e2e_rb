@@ -1,7 +1,7 @@
 PATH
   remote: ..
   specs:
-    e2e_rb (0.1.0)
+    e2e_rb (0.1.0.beta)
 
 GEM
   remote: https://rubygems.org/
